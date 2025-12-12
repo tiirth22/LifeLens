@@ -1,0 +1,7 @@
+{
+  "name": "LifeLens VisionRefiner",
+  "description": "An AI-powered multimodal capture guidance system that analyzes images to provide specific, step-by-step instructions for capturing better visual data.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
